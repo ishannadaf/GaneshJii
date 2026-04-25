@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="GaneshJii.Views.ExpensesPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    BackgroundColor="#F6EFE7"
+    Title="Expenses">
+
+    <Grid>
+
+        <ScrollView>
+            <VerticalStackLayout Padding="20" Spacing="20">
+
+                <!-- HEADER -->
+                <HorizontalStackLayout Spacing="10">
+                    <Label Text="GaneshJi"
+                           FontSize="20"
+                           FontAttributes="Bold"
+                           TextColor="#B34700"/>
+                </HorizontalStackLayout>
+
+                <!-- TOTAL OUTFLOW -->
+                <Frame BackgroundColor="#FF6A00"
+                       CornerRadius="25"
+                       Padding="20">
+
+                    <VerticalStackLayout Spacing="10">
+
+                        <Label Text="TOTAL OUTFLOW"
+                               TextColor="#FFE0B2"
+                               FontSize="12"/>
+
+                        <Label Text="₹84,250"
+                               FontSize="28"
+                               FontAttributes="Bold"
+                               TextColor="White"/>
+
+                        <Button Text="+ Add New Expense"
+                                BackgroundColor="White"
+                                TextColor="#B34700"
+                                CornerRadius="20"
+                                Clicked="OnAddExpenseClicked"/>
+
+                        <Label Text="● Within Budget"
+                               TextColor="White"
+                               FontSize="12"/>
+
+                    </VerticalStackLayout>
+                </Frame>
+
+                <!-- CATEGORY FILTER -->
+                <HorizontalStackLayout Spacing="10">
+                    <Frame BackgroundColor="#F3C969" CornerRadius="20" Padding="10">
+                        <Label Text="All"/>
+                    </Frame>
+                    <Frame BackgroundColor="#E0D7CE" CornerRadius="20" Padding="10">
+                        <Label Text="Flowers"/>
+                    </Frame>
+                    <Frame BackgroundColor="#E0D7CE" CornerRadius="20" Padding="10">
+                        <Label Text="Decoration"/>
+                    </Frame>
+                    <Frame BackgroundColor="#E0D7CE" CornerRadius="20" Padding="10">
+                        <Label Text="Food"/>
+                    </Frame>
+                </HorizontalStackLayout>
+
+                <!-- RECENT TRANSACTIONS -->
+                <Frame BackgroundColor="White"
+                       CornerRadius="20"
+                       Padding="20">
+
+                    <VerticalStackLayout Spacing="15">
+
+                        <Label Text="Recent Transactions"
+                               FontSize="18"
+                               FontAttributes="Bold"/>
+
+                        <!-- ITEM -->
+                        <Grid ColumnDefinitions="*,Auto">
+                            <VerticalStackLayout>
+                                <Label Text="Fresh Marigolds &amp; Lotus" FontAttributes="Bold"/>
+                                <Label Text="Vendor: Sai Flower Mart"
+                                       FontSize="12"
+                                       TextColor="#6E6E6E"/>
+                            </VerticalStackLayout>
+
+                            <Label Text="₹12,400"
+                                   Grid.Column="1"
+                                   TextColor="Red"
+                                   FontAttributes="Bold"/>
+                        </Grid>
+
+                        <Grid ColumnDefinitions="*,Auto">
+                            <VerticalStackLayout>
+                                <Label Text="Modak Catering Deposit" FontAttributes="Bold"/>
+                                <Label Text="Vendor: Raj Sweets"
+                                       FontSize="12"
+                                       TextColor="#6E6E6E"/>
+                            </VerticalStackLayout>
+
+                            <Label Text="₹45,000"
+                                   Grid.Column="1"
+                                   TextColor="Red"
+                                   FontAttributes="Bold"/>
+                        </Grid>
+
+                    </VerticalStackLayout>
+                </Frame>
+
+                <!-- DISTRIBUTION -->
+                <Frame BackgroundColor="#EDE7E0"
+                       CornerRadius="20"
+                       Padding="20">
+
+                    <VerticalStackLayout Spacing="10">
+
+                        <Label Text="Distribution"
+                               FontSize="16"
+                               FontAttributes="Bold"/>
+
+                        <Label Text="Food &amp; Catering 53%"/>
+                        <ProgressBar Progress="0.53" ProgressColor="#B34700"/>
+
+                        <Label Text="Decoration 28%"/>
+                        <ProgressBar Progress="0.28" ProgressColor="#F3C969"/>
+
+                        <Label Text="Logistics 19%"/>
+                        <ProgressBar Progress="0.19" ProgressColor="#1976D2"/>
+
+                    </VerticalStackLayout>
+                </Frame>
+
+            </VerticalStackLayout>
+        </ScrollView>
+
+        <!-- FLOAT BUTTON -->
+        <Button Text="+"
+                WidthRequest="60"
+                HeightRequest="60"
+                CornerRadius="30"
+                BackgroundColor="#B34700"
+                TextColor="White"
+                HorizontalOptions="End"
+                VerticalOptions="End"
+                Margin="20"
+                Clicked="OnAddExpenseClicked"/>
+
+    </Grid>
+
+</ContentPage>

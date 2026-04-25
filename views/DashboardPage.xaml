@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="GaneshJii.Views.DashboardPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    BackgroundColor="#F6EFE7"
+    Title="Dashboard">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="20">
+
+            <!-- HEADER -->
+            <VerticalStackLayout Spacing="5">
+                <Label Text="NAMASTE, GANESH!"
+                       FontSize="12"
+                       TextColor="#6E6E6E"/>
+
+                <Label Text="Dashboard Overview"
+                       FontSize="24"
+                       FontAttributes="Bold"/>
+            </VerticalStackLayout>
+
+            <!-- EVENT TAG -->
+            <Frame BackgroundColor="#F3C969"
+                   CornerRadius="20"
+                   Padding="10"
+                   HasShadow="False"
+                   HorizontalOptions="Start">
+                <Label Text="GANESH CHATURTHI 2024"
+                       FontSize="12"
+                       TextColor="#1A1A1A"/>
+            </Frame>
+
+            <!-- TOTAL DONATIONS -->
+            <Frame BackgroundColor="#E65100"
+                   CornerRadius="20"
+                   Padding="20"
+                   HasShadow="False">
+
+                <VerticalStackLayout>
+                    <Label Text="TOTAL DONATIONS"
+                           FontSize="12"
+                           TextColor="#FFE0B2"/>
+
+                    <Label Text="₹4,82,000"
+                           FontSize="28"
+                           FontAttributes="Bold"
+                           TextColor="White"/>
+
+                    <Label Text="+12% from yesterday"
+                           FontSize="12"
+                           TextColor="#FFE0B2"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- TOTAL EXPENSE -->
+            <Frame BackgroundColor="#2E2E2E"
+                   CornerRadius="20"
+                   Padding="20"
+                   HasShadow="False">
+
+                <VerticalStackLayout>
+                    <Label Text="TOTAL EXPENSES"
+                           FontSize="12"
+                           TextColor="#BDBDBD"/>
+
+                    <Label Text="₹1,15,400"
+                           FontSize="28"
+                           FontAttributes="Bold"
+                           TextColor="White"/>
+
+                    <Label Text="42 active vouchers"
+                           FontSize="12"
+                           TextColor="#BDBDBD"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- WALLET -->
+            <Frame BackgroundColor="#F3C969"
+                   CornerRadius="20"
+                   Padding="20"
+                   HasShadow="False">
+
+                <VerticalStackLayout>
+                    <Label Text="WALLET BALANCE"
+                           FontSize="12"
+                           TextColor="#5D4037"/>
+
+                    <Label Text="₹3,66,600"
+                           FontSize="28"
+                           FontAttributes="Bold"
+                           TextColor="#3E2723"/>
+
+                    <Label Text="Available for festival costs"
+                           FontSize="12"
+                           TextColor="#5D4037"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- PROGRESS -->
+            <Frame BackgroundColor="#EDE7E0"
+                   CornerRadius="20"
+                   Padding="20"
+                   HasShadow="False">
+
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="Pandal Progress"
+                           FontSize="18"
+                           FontAttributes="Bold"/>
+
+                    <Label Text="The main stage decoration is 75% complete. Scheduled for inauguration in 3 days."
+                           FontSize="13"
+                           TextColor="#6E6E6E"/>
+
+                    <!-- PROGRESS BAR -->
+                    <ProgressBar Progress="0.75"
+                                 HeightRequest="6"
+                                 BackgroundColor="#D7CCC8"
+                                 ProgressColor="#E65100"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- ACTIONS -->
+            <Frame BackgroundColor="#EFE6DB"
+                   CornerRadius="20"
+                   Padding="15"
+                   HasShadow="False">
+
+                <HorizontalStackLayout Spacing="15">
+
+                    <Button Text="➕"
+                            WidthRequest="40"
+                            HeightRequest="40"
+                            CornerRadius="20"
+                            BackgroundColor="#E65100"
+                            Clicked="OnAddDonationClicked"
+                            TextColor="White"/>
+
+                    <VerticalStackLayout>
+                        <Label Text="Add Donation"
+                               FontAttributes="Bold"/>
+
+                        <Label Text="Log a new contribution"
+                               FontSize="12"
+                               TextColor="#6E6E6E"/>
+                    </VerticalStackLayout>
+                </HorizontalStackLayout>
+            </Frame>
+
+            <Frame BackgroundColor="#EFE6DB"
+                   CornerRadius="20"
+                   Padding="15"
+                   HasShadow="False">
+
+                <HorizontalStackLayout Spacing="15">
+
+                    <Button Text="🧾"
+                            WidthRequest="40"
+                            HeightRequest="40"
+                            CornerRadius="20"
+                            BackgroundColor="#2E2E2E"
+                            Clicked="OnAddExpenseClicked"
+                            TextColor="White"/>
+
+                    <VerticalStackLayout>
+                        <Label Text="Add Expense"
+                               FontAttributes="Bold"/>
+
+                        <Label Text="Register a vendor bill"
+                               FontSize="12"
+                               TextColor="#6E6E6E"/>
+                    </VerticalStackLayout>
+                </HorizontalStackLayout>
+            </Frame>
+
+            <!-- RECENT ACTIVITY -->
+            <Frame BackgroundColor="#FFFFFF"
+                   CornerRadius="20"
+                   Padding="20"
+                   HasShadow="False">
+
+                <VerticalStackLayout Spacing="15">
+
+                    <Label Text="Recent Activity"
+                           FontSize="18"
+                           FontAttributes="Bold"/>
+
+                    <Label Text="Rahul Sharma donated ₹5,000"
+                           FontSize="14"/>
+
+                    <Label Text="Flowers &amp; Decoration ₹12,500"
+                           FontSize="14"/>
+
+                    <Label Text="New Volunteer Joined"
+                           FontSize="14"/>
+
+                </VerticalStackLayout>
+            </Frame>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

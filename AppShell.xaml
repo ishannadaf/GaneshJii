@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="GaneshJii.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:views="clr-namespace:GaneshJii.Views"
+    Title="GaneshJi"
+    FlyoutBehavior="Flyout">
+
+    <!-- DASHBOARD -->
+    <FlyoutItem Title="Dashboard">
+        <ShellContent ContentTemplate="{DataTemplate views:DashboardPage}" />
+    </FlyoutItem>
+
+
+    <!-- DONATIONS -->
+    <FlyoutItem Title="Donations">
+        <ShellContent ContentTemplate="{DataTemplate views:DonationsPage}" />
+    </FlyoutItem>
+
+    <FlyoutItem Title="Expenses">
+        <ShellContent ContentTemplate="{DataTemplate views:ExpensesPage}" />
+    </FlyoutItem>
+
+    <FlyoutItem Title="Reports">
+        <ShellContent ContentTemplate="{DataTemplate views:ReportsPage}" />
+    </FlyoutItem>
+
+    <FlyoutItem Title="Settings">
+        <ShellContent ContentTemplate="{DataTemplate views:SettingsPage}" />
+    </FlyoutItem>
+
+    <MenuItem Text=" "
+          IsEnabled="False" />
+    <MenuItem Text="Logout"
+          Clicked="OnLogoutClicked" />
+
+</Shell>

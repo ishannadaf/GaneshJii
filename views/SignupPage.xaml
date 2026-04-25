@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="GaneshJii.Views.SignupPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    BackgroundColor="#F6EFE7"
+    Title="Signup">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="20">
+
+            <!-- HEADER -->
+            <Label Text="Create Mandal Account"
+                   FontSize="26"
+                   FontAttributes="Bold"
+                   TextColor="#B34700"
+                   HorizontalTextAlignment="Center"/>
+
+            <!-- CARD -->
+            <Border BackgroundColor="White"
+                    StrokeThickness="0"
+                    StrokeShape="RoundRectangle 25"
+                    Padding="20">
+
+                <VerticalStackLayout Spacing="15">
+
+                    <!-- INPUTS -->
+                    <Entry Placeholder="Mandal Name" x:Name="MandalNameEntry" StyleClass="input"/>
+                    <Entry Placeholder="Area" x:Name="AreaEntry" StyleClass="input"/>
+                    <Entry Placeholder="City" x:Name="CityEntry" StyleClass="input"/>
+                    <Entry Placeholder="District" x:Name="DistrictEntry" StyleClass="input"/>
+                    <Entry Placeholder="State" x:Name="StateEntry" StyleClass="input"/>
+                    <Entry Placeholder="Pincode" Keyboard="Numeric" x:Name="PincodeEntry" StyleClass="input"/>
+                    <Entry Placeholder="President Name" x:Name="PresidentEntry" StyleClass="input"/>
+
+                    <!-- WHATSAPP -->
+                    <Label Text="WhatsApp Number" FontSize="12" TextColor="#6E6E6E"/>
+
+                    <Border BackgroundColor="#F3ECE4"
+                            StrokeThickness="0"
+                            StrokeShape="RoundRectangle 15">
+
+                        <Grid ColumnDefinitions="Auto,*,Auto" Padding="10">
+
+                            <Label Text="+91" VerticalOptions="Center"/>
+
+                            <Entry x:Name="WhatsappEntry"
+                                   Grid.Column="1"
+                                   Placeholder="Enter number"
+                                   Keyboard="Telephone"
+                                   BackgroundColor="Transparent"/>
+
+                            <Button Text="VERIFY"
+                                    Grid.Column="2"
+                                    FontSize="12"
+                                    BackgroundColor="#FFE8D5"
+                                    TextColor="#B34700"
+                                    CornerRadius="10"
+                                    Clicked="OnSendOtpClicked"/>
+                        </Grid>
+                    </Border>
+
+                    <!-- OTP INPUT -->
+                    <Label Text="Enter OTP" FontSize="12" TextColor="#6E6E6E"/>
+
+                    <HorizontalStackLayout Spacing="10" HorizontalOptions="Center">
+
+                        <Entry x:Name="Otp1" MaxLength="1" WidthRequest="50" HeightRequest="50"
+                               BackgroundColor="#F3ECE4" HorizontalTextAlignment="Center"/>
+
+                        <Entry x:Name="Otp2" MaxLength="1" WidthRequest="50" HeightRequest="50"
+                               BackgroundColor="#F3ECE4" HorizontalTextAlignment="Center"/>
+
+                        <Entry x:Name="Otp3" MaxLength="1" WidthRequest="50" HeightRequest="50"
+                               BackgroundColor="#F3ECE4" HorizontalTextAlignment="Center"/>
+
+                        <Entry x:Name="Otp4" MaxLength="1" WidthRequest="50" HeightRequest="50"
+                               BackgroundColor="#F3ECE4" HorizontalTextAlignment="Center"/>
+                    </HorizontalStackLayout>
+
+                    <!-- TERMS -->
+                    <HorizontalStackLayout Spacing="10">
+                        <CheckBox x:Name="TermsCheckBox"/>
+                        <Label Text="I agree to Terms &amp; Conditions"
+                               VerticalOptions="Center"
+                               TextColor="#6E6E6E"/>
+                    </HorizontalStackLayout>
+
+                    <!-- CREATE BUTTON -->
+                    <Button Text="Create Account →"
+                            BackgroundColor="#F97316"
+                            TextColor="White"
+                            HeightRequest="55"
+                            CornerRadius="15"
+                            Clicked="OnSignupClicked"/>
+
+                    <!-- LOGIN NAV -->
+                    <Button Text="Already have an account? Login"
+                            BackgroundColor="Transparent"
+                            TextColor="#B34700"
+                            FontAttributes="Bold"
+                            Clicked="OnLoginClicked"/>
+
+                </VerticalStackLayout>
+            </Border>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

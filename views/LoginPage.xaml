@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="GaneshJii.Views.LoginPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    BackgroundColor="#F6EFE7">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="20">
+
+            <!-- HEADER -->
+            <VerticalStackLayout Spacing="5" HorizontalOptions="Center">
+                <Label Text="GaneshJi"
+                       FontSize="32"
+                       FontAttributes="Bold"
+                       TextColor="#B34700"
+                       HorizontalTextAlignment="Center"/>
+
+                <Label Text="Festival Management &amp; Devotion"
+                       FontSize="14"
+                       TextColor="#8C7B6A"
+                       HorizontalTextAlignment="Center"/>
+            </VerticalStackLayout>
+
+            <!-- CARD -->
+            <Frame CornerRadius="25"
+                   Padding="20"
+                   BackgroundColor="White"
+                   HasShadow="True">
+
+                <VerticalStackLayout Spacing="20">
+
+                    <Label Text="Welcome Back"
+                           FontSize="24"
+                           FontAttributes="Bold"
+                           TextColor="#1A1A1A"/>
+
+                    <Label Text="Enter your mobile number to get started"
+                           FontSize="14"
+                           TextColor="#6E6E6E"/>
+
+                    <!-- MOBILE INPUT -->
+                    <VerticalStackLayout Spacing="5">
+                        <Label Text="MOBILE NUMBER"
+                               FontSize="12"
+                               TextColor="#6E6E6E"/>
+
+                        <Border BackgroundColor="#F3ECE4"
+        StrokeThickness="0"
+        StrokeShape="RoundRectangle 15">
+
+                            <VerticalStackLayout Padding="10,5" Spacing="2">
+
+                                <!-- ROW -->
+                                <Grid ColumnDefinitions="Auto,*,Auto"
+                                    VerticalOptions="Center">
+
+                                    <!-- +91 -->
+                                    <Label Text="+91"
+                                       VerticalOptions="Center"
+                                       Margin="5,0"
+                                       TextColor="#333"/>
+
+                                    <!-- ENTRY -->
+                                    <Entry x:Name="MobileEntry"
+                                       Grid.Column="1"
+                                       Placeholder="00000 00000"
+                                       Keyboard="Numeric"
+                                       BackgroundColor="Transparent"
+                                       HorizontalOptions="FillAndExpand"
+                                       Margin="10,0"
+                                       HeightRequest="40"/>
+
+                                    <!-- BUTTON -->
+                                    <Button Text="SEND OTP"
+                                        Grid.Column="2"
+                                        FontSize="12"
+                                        Padding="10,5"
+                                        BackgroundColor="#FFE8D5"
+                                        TextColor="#B34700"
+                                        CornerRadius="10"
+                                        VerticalOptions="Center"
+                                        Clicked="OnSendOtpClicked"/>
+                                </Grid>
+
+                                
+                            </VerticalStackLayout>
+                        </Border>
+                    </VerticalStackLayout>
+
+                    <!-- OTP -->
+                    <VerticalStackLayout Spacing="5">
+                        <Label Text="ONE-TIME PASSWORD"
+                               FontSize="12"
+                               TextColor="#6E6E6E"/>
+
+                        <HorizontalStackLayout Spacing="10">
+
+                            <Entry MaxLength="1" WidthRequest="50" HeightRequest="50"
+                                   BackgroundColor="#F3ECE4"
+                                   HorizontalTextAlignment="Center"
+                                   Keyboard="Numeric"/>
+
+                            <Entry MaxLength="1" WidthRequest="50" HeightRequest="50"
+                                   BackgroundColor="#F3ECE4"
+                                   HorizontalTextAlignment="Center"
+                                   Keyboard="Numeric"/>
+
+                            <Entry MaxLength="1" WidthRequest="50" HeightRequest="50"
+                                   BackgroundColor="#F3ECE4"
+                                   HorizontalTextAlignment="Center"
+                                   Keyboard="Numeric"/>
+
+                            <Entry MaxLength="1" WidthRequest="50" HeightRequest="50"
+                                   BackgroundColor="#F3ECE4"
+                                   HorizontalTextAlignment="Center"
+                                   Keyboard="Numeric"/>
+                        </HorizontalStackLayout>
+                    </VerticalStackLayout>
+
+                    <!-- RESEND -->
+                    <Grid ColumnDefinitions="*,Auto">
+                        <Label Text="Didn't receive code?"
+                               TextColor="#6E6E6E"/>
+
+                        <Label x:Name="ResendLabel"
+                               Text="Resend in 0:45"
+                               TextColor="#B34700"
+                               Grid.Column="1"/>
+                    </Grid>
+
+                    <!-- LOGIN BUTTON -->
+                    <Button Text="Login to Account →"
+                            BackgroundColor="#F97316"
+                            TextColor="White"
+                            HeightRequest="55"
+                            CornerRadius="15"
+                            Clicked="OnLoginClicked"/>
+
+                    <Button Text="Create New Mandal Account"
+                        BackgroundColor="Transparent"
+                        TextColor="#B34700"
+                        FontAttributes="Bold"
+                        Clicked="OnSignupClicked"/>
+
+                    <!-- TERMS -->
+                    <Label HorizontalTextAlignment="Center"
+                           FontSize="12"
+                           TextColor="#6E6E6E">
+                        <Label.FormattedText>
+                            <FormattedString>
+                                <Span Text="By continuing, you agree to our "/>
+                                <Span Text="Terms of Service" TextDecorations="Underline"/>
+                                <Span Text=" and "/>
+                                <Span Text="Privacy Policy" TextDecorations="Underline"/>
+                            </FormattedString>
+                        </Label.FormattedText>
+                    </Label>
+
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- FOOTER -->
+            <Frame BackgroundColor="#EFE6DB"
+                   CornerRadius="20"
+                   Padding="10"
+                   HorizontalOptions="Center">
+
+                <Label Text="✨ TRUSTED BY 500+ MANDALS ✨"
+                       FontSize="12"
+                       TextColor="#6E6E6E"/>
+            </Frame>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

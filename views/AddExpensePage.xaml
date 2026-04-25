@@ -1,0 +1,52 @@
+<ContentPage
+    x:Class="GaneshJii.Views.AddExpensePage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    BackgroundColor="#F6EFE7"
+    Title="Add Expense">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="20">
+
+            <Label Text="Add Expense"
+                   FontSize="24"
+                   FontAttributes="Bold"
+                   TextColor="#B34700"/>
+
+            <Border BackgroundColor="White"
+                    StrokeShape="RoundRectangle 25"
+                    Padding="20">
+
+                <VerticalStackLayout Spacing="15">
+
+                    <Entry Placeholder="Expense Title" x:Name="TitleEntry"/>
+                    <Entry Placeholder="Vendor Name" x:Name="VendorEntry"/>
+                    <Entry Placeholder="Amount" Keyboard="Numeric" x:Name="AmountEntry"/>
+
+                    <!-- CATEGORY -->
+                    <Picker Title="Select Category"
+                            x:Name="CategoryPicker">
+                        <Picker.Items>
+                            <x:String>Flowers</x:String>
+                            <x:String>Decoration</x:String>
+                            <x:String>Food</x:String>
+                            <x:String>Logistics</x:String>
+                        </Picker.Items>
+                    </Picker>
+
+                    <!-- RECEIVED BY -->
+                    <Entry Text="Ganesh (Admin)"
+                           IsReadOnly="True"/>
+
+                    <Button Text="Save Expense →"
+                            BackgroundColor="#B34700"
+                            TextColor="White"
+                            CornerRadius="15"
+                            Clicked="OnSaveClicked"/>
+
+                </VerticalStackLayout>
+            </Border>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
